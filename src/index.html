@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FlipPlay - One Platform, Endless Entertainment</title>
+    <!-- Tailwind CSS via CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            red: '#E50914',
+                            purple: '#8B5CF6',
+                            dark: '#0F172A',
+                            card: '#1E293B'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- Custom CSS (Opsional) -->
+    <link rel="stylesheet" href="assets/style.css">
+</head>
+<body class="bg-brand-dark text-slate-100 font-sans antialiased selection:bg-brand-red selection:text-white">
+
+    <!-- NAVBAR (Semantik: <header> & <nav>) -->
+    <header class="sticky top-0 z-50 bg-brand-dark/90 backdrop-blur-md border-b border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <!-- Logo -->
+                <div class="flex items-center gap-2">
+                    <span class="text-2xl font-black tracking-wider text-transparent bg-clip-text bg-gradient-to-r from-brand-red to-brand-purple">
+                        FLIPPLAY
+                    </span>
+                </div>
+
+                <!-- Desktop Navigation Menu -->
+                <!-- Tambahkan link 'Vibe Grid' di dalam <nav> pada file index.html -->
+                <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-300">
+                    <a href="#hero" class="hover:text-white transition">Beranda</a>
+                    <a href="vibe-grid.html" class="hover:text-white transition">Search</a>
+                    <a href="creator-studio.html" class="hover:text-white transition">Creator Studio</a>
+                    <a href="#fitur" class="hover:text-white transition">Fitur Utama</a>
+                    <a href="#katalog" class="hover:text-white transition">Katalog</a>
+                    <a href="#kontak" class="hover:text-white transition">Kontak</a>
+                </nav>
+
+                <!-- CTA Button Header -->
+                <div class="hidden md:flex items-center gap-4">
+                    <a href="#kontak" class="px-4 py-2 text-sm font-semibold text-white bg-gradient-to-r from-brand-red to-brand-purple rounded-lg hover:opacity-90 transition shadow-lg shadow-brand-red/20">
+                        Coba Gratis
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <div class="md:hidden flex items-center">
+                    <button id="menu-btn" aria-label="Buka Menu" class="text-slate-300 hover:text-white focus:outline-none">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-brand-card border-b border-slate-800 px-4 pt-2 pb-4 space-y-3">
+            <a href="#hero" class="block text-slate-300 hover:text-white mobile-link">Beranda</a>
+            <a href="vibe-grid.html" class="block text-slate-300 hover:text-white mobile-link">Search</a>
+            <a href="creator-studio.html" class="block text-slate-300 hover:text-white mobile-link">Creator Studio</a>
+            <a href="#fitur" class="block text-slate-300 hover:text-white mobile-link">Fitur Utama</a>
+            <a href="#katalog" class="block text-slate-300 hover:text-white mobile-link">Katalog</a>
+            <a href="#kontak" class="block text-slate-300 hover:text-white mobile-link">Kontak</a>
+            <a href="#kontak" class="block text-center w-full py-2 text-sm font-semibold text-white bg-brand-red rounded-lg mobile-link">Coba Gratis</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- HERO SECTION (Semantik: <section>) -->
+        <section id="hero" class="relative py-20 lg:py-32 overflow-hidden">
+            <div class="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-96 h-96 bg-brand-red/20 blur-3xl rounded-full pointer-events-none"></div>
+            <div class="absolute top-1/3 right-10 w-80 h-80 bg-brand-purple/20 blur-3xl rounded-full pointer-events-none"></div>
+
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+                <div class="text-center max-w-3xl mx-auto space-y-6">
+                    <span class="inline-block px-3 py-1 text-xs font-semibold tracking-wider text-brand-purple bg-brand-purple/10 border border-brand-purple/30 rounded-full uppercase">
+                        Platform Hiburan All-in-One
+                    </span>
+                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-white leading-tight">
+                        Nonton Anime & Baca Manga Dalam <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-red to-brand-purple">Satu Aplikasi</span>
+                    </h1>
+                    <p class="text-base sm:text-lg text-slate-400">
+                        FlipPlay menggabungkan layanan streaming video HD dan digital reader terpadu. Nikmati anime, drama, manga, hingga light novel favoritmu tanpa ribet pindah aplikasi.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4 justify-center pt-4">
+                        <a href="#katalog" class="px-8 py-3 font-semibold text-white bg-gradient-to-r from-brand-red to-brand-purple rounded-xl hover:scale-105 transition shadow-xl shadow-brand-red/20 text-center">
+                            Jelajahi Sekarang
+                        </a>
+                        <a href="#fitur" class="px-8 py-3 font-semibold text-slate-300 bg-slate-800/80 border border-slate-700 rounded-xl hover:bg-slate-800 hover:text-white transition text-center">
+                            Pelajari Fitur
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTENT SECTION: FITUR & KATALOG (Semantik: <section> & <article>) -->
+        <!-- Fitur Utama -->
+        <section id="fitur" class="py-16 bg-slate-900/50">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-2xl mx-auto mb-12">
+                    <h2 class="text-3xl font-bold text-white">Mengapa Memilih FlipPlay?</h2>
+                    <p class="text-slate-400 mt-2">Didesain khusus untuk memberikan pengalaman entertainment terbaik untukmu.</p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <article class="bg-brand-card p-6 rounded-2xl border border-slate-800 hover:border-slate-700 transition">
+                        <div class="w-12 h-12 bg-brand-red/10 text-brand-red rounded-xl flex items-center justify-center mb-4 text-2xl font-bold">
+                            🎬
+                        </div>
+                        <h3 class="text-xl font-semibold text-white mb-2">Streaming HD Ultra Fast</h3>
+                        <p class="text-slate-400 text-sm leading-relaxed">
+                            Nonton episode terbaru anime dan drama favoritmu dengan kualitas hingga 4K tanpa buffering.
+                        </p>
+                    </article>
+
+                    <article class="bg-brand-card p-6 rounded-2xl border border-slate-800 hover:border-slate-700 transition">
+                        <div class="w-12 h-12 bg-brand-purple/10 text-brand-purple rounded-xl flex items-center justify-center mb-4 text-2xl font-bold">
+                            📚
+                        </div>
+                        <h3 class="text-xl font-semibold text-white mb-2">Smart Digital Reader</h3>
+                        <p class="text-slate-400 text-sm leading-relaxed">
+                            Fitur baca manga & light novel yang nyaman dengan mode malam, auto-scroll, dan panel terpadu.
+                        </p>
+                    </article>
+
+                    <article class="bg-brand-card p-6 rounded-2xl border border-slate-800 hover:border-slate-700 transition">
+                        <div class="w-12 h-12 bg-blue-500/10 text-blue-400 rounded-xl flex items-center justify-center mb-4 text-2xl font-bold">
+                            🔄
+                        </div>
+                        <h3 class="text-xl font-semibold text-white mb-2">Sinkronisasi Progres</h3>
+                        <p class="text-slate-400 text-sm leading-relaxed">
+                            Beralih dari menonton video ke membaca cerita lanjutan hanya dalam satu klik tanpa kehilangan riwayat.
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Katalog Populer -->
+        <section id="katalog" class="py-16">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex flex-col md:flex-row md:items-end justify-between mb-12">
+                    <div>
+                        <h2 class="text-3xl font-bold text-white">Sedang Populer di FlipPlay</h2>
+                        <p class="text-slate-400 mt-2">Pilihan konten terbanyak yang dinikmati pengguna minggu ini.</p>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-6">
+                    <article class="bg-brand-card rounded-xl overflow-hidden border border-slate-800 hover:scale-105 transition duration-300">
+                        <div class="h-48 bg-slate-800 relative flex items-center justify-center text-slate-500">
+                            <img src="images/catalog/anime-1.jpg" alt="Cyber Samurai 2077" class="w-full h-full object-cover">
+                            <span class="absolute top-2 left-2 bg-brand-red text-white text-xs px-2 py-1 rounded font-bold">Video</span>
+                        </div>
+                        <div class="p-4">
+                            <h3 class="font-bold text-white truncate">Cyber Samurai 2077</h3>
+                            <p class="text-xs text-slate-400 mt-1">Sci-Fi • Action</p>
+                        </div>
+                    </article>
+
+                    <article class="bg-brand-card rounded-xl overflow-hidden border border-slate-800 hover:scale-105 transition duration-300">
+                        <div class="h-48 bg-slate-800 relative flex items-center justify-center text-slate-500">
+                            <img src="images/catalog/manga1.jpg" alt="Shadow Monarch" class="w-full h-full object-cover">
+                            <span class="absolute top-2 left-2 bg-brand-purple text-white text-xs px-2 py-1 rounded font-bold">Manga</span>
+                        </div>
+                        <div class="p-4">
+                            <h3 class="font-bold text-white truncate">Shadow Monarch</h3>
+                            <p class="text-xs text-slate-400 mt-1">Fantasy • Adventure</p>
+                        </div>
+                    </article>
+
+                    <article class="bg-brand-card rounded-xl overflow-hidden border border-slate-800 hover:scale-105 transition duration-300">
+                        <div class="h-48 bg-slate-800 relative flex items-center justify-center text-slate-500">
+                            <img src="images/catalog/drame.jpg" alt="Tokyo Nights" class="w-full h-full object-cover">
+                            <span class="absolute top-2 left-2 bg-brand-red text-white text-xs px-2 py-1 rounded font-bold">Video</span>
+                        </div>
+                        <div class="p-4">
+                            <h3 class="font-bold text-white truncate">Tokyo Nights</h3>
+                            <p class="text-xs text-slate-400 mt-1">Romance • Drama</p>
+                        </div>
+                    </article>
+
+                    <article class="bg-brand-card rounded-xl overflow-hidden border border-slate-800 hover:scale-105 transition duration-300">
+                        <div class="h-48 bg-slate-800 relative flex items-center justify-center text-slate-500">
+                            <img src="images/catalog/novel1.jpg" alt="Re:Zero Kingdom" class="w-full h-full object-cover">
+                            <span class="absolute top-2 left-2 bg-brand-purple text-white text-xs px-2 py-1 rounded font-bold">Novel</span>
+                        </div>
+                        <div class="p-4">
+                            <h3 class="font-bold text-white truncate">Re:Zero Kingdom</h3>
+                            <p class="text-xs text-slate-400 mt-1">Isekai • Magic</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT FORM SECTION (Semantik: <section> & <form>) -->
+        <section id="kontak" class="py-16 bg-slate-900/50">
+            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="bg-brand-card border border-slate-800 rounded-3xl p-8 sm:p-12 shadow-2xl">
+                    <div class="text-center mb-8">
+                        <h2 class="text-3xl font-bold text-white">Hubungi Tim FlipPlay</h2>
+                        <p class="text-slate-400 mt-2 text-sm">Punya pertanyaan, kritik, atau tertarik bekerja sama? Tulis pesanmu di bawah ini.</p>
+                    </div>
+
+                    <form id="contact-form" action="#" method="POST" class="space-y-6">
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                            <div>
+                                <label for="nama" class="block text-xs font-semibold text-slate-300 uppercase tracking-wider mb-2">Nama Lengkap</label>
+                                <input type="text" id="nama" name="nama" required placeholder="Masukkan nama kamu" class="w-full bg-slate-900 border border-slate-700 rounded-xl px-4 py-3 text-slate-100 placeholder-slate-500 focus:outline-none focus:border-brand-purple focus:ring-1 focus:ring-brand-purple transition">
+                            </div>
+                            <div>
+                                <label for="email" class="block text-xs font-semibold text-slate-300 uppercase tracking-wider mb-2">Alamat Email</label>
+                                <input type="email" id="email" name="email" required placeholder="nama@email.com" class="w-full bg-slate-900 border border-slate-700 rounded-xl px-4 py-3 text-slate-100 placeholder-slate-500 focus:outline-none focus:border-brand-purple focus:ring-1 focus:ring-brand-purple transition">
+                            </div>
+                        </div>
+
+                        <div>
+                            <label for="subjek" class="block text-xs font-semibold text-slate-300 uppercase tracking-wider mb-2">Subjek Pesan</label>
+                            <input type="text" id="subjek" name="subjek" required placeholder="Contoh: Pertanyaan Akses Beta" class="w-full bg-slate-900 border border-slate-700 rounded-xl px-4 py-3 text-slate-100 placeholder-slate-500 focus:outline-none focus:border-brand-purple focus:ring-1 focus:ring-brand-purple transition">
+                        </div>
+
+                        <div>
+                            <label for="pesan" class="block text-xs font-semibold text-slate-300 uppercase tracking-wider mb-2">Pesan</label>
+                            <textarea id="pesan" name="pesan" rows="4" required placeholder="Tuliskan pesanmu secara rinci di sini..." class="w-full bg-slate-900 border border-slate-700 rounded-xl px-4 py-3 text-slate-100 placeholder-slate-500 focus:outline-none focus:border-brand-purple focus:ring-1 focus:ring-brand-purple transition"></textarea>
+                        </div>
+
+                        <button type="submit" class="w-full py-4 text-center font-bold text-white bg-gradient-to-r from-brand-red to-brand-purple rounded-xl hover:opacity-90 transition shadow-lg shadow-brand-red/20">
+                            Kirim Pesan
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER (Semantik: <footer>) -->
+    <footer class="bg-brand-dark border-t border-slate-800 text-slate-400 py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
+                <div class="space-y-4 md:col-span-1">
+                    <span class="text-xl font-black text-transparent bg-clip-text bg-gradient-to-r from-brand-red to-brand-purple">
+                        FLIPPLAY
+                    </span>
+                    <p class="text-xs text-slate-400 leading-relaxed">
+                        Platform hiburan digital generasi baru yang mengintegrasikan streaming video dan membaca digital dalam satu aplikasi terpadu.
+                    </p>
+                </div>
+
+                <div>
+                    <h4 class="text-white font-semibold text-sm mb-4">Navigasi</h4>
+                    <ul class="space-y-2 text-xs">
+                        <li><a href="#hero" class="hover:text-white transition">Beranda</a></li>
+                        <li><a href="#fitur" class="hover:text-white transition">Fitur Utama</a></li>
+                        <li><a href="#katalog" class="hover:text-white transition">Katalog</a></li>
+                        <li><a href="#kontak" class="hover:text-white transition">Hubungi Kami</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="text-white font-semibold text-sm mb-4">Ketentuan</h4>
+                    <ul class="space-y-2 text-xs">
+                        <li><a href="#" class="hover:text-white transition">Kebijakan Privasi</a></li>
+                        <li><a href="#" class="hover:text-white transition">Syarat & Ketentuan</a></li>
+                        <li><a href="#" class="hover:text-white transition">Lisensi Konten</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="text-white font-semibold text-sm mb-4">Status Layanan</h4>
+                    <div class="flex items-center gap-2 text-xs text-emerald-400">
+                        <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                        Semua Sistem Normal
+                    </div>
+                </div>
+            </div>
+
+            <div class="pt-8 border-t border-slate-800/80 text-center text-xs text-slate-500">
+                <p>&copy; 2026 FlipPlay Inc. Seluruh Hak Cipta Dilindungi Undang-Undang.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- External JavaScript -->
+    <script src="js/main.js"></script>
+</body>
+</html>
